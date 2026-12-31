@@ -6,7 +6,7 @@ Civil engineer in Dehradun, Uttarakhand. Over 4 years as a Junior Engineer at th
 
 **Software:** AutoCAD, Revit, STAAD.Pro, MS Project, MS Excel
 
-**Project (in progress):** [Planning and estimation of a G+2 residential building](https://yugankrawat27-code.github.io/yugank-rawat/)
+**Project (in progress):** [Planning and estimation of a G+2 residential building](https://yugank-rawat-portfolio.github.io/)
 
 **LinkedIn:** https://www.linkedin.com/in/yugank-rawat-a01977459
 
