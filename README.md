@@ -1,16 +1,13 @@
-## Hi there 👋
+# Yugank Rawat
 
-<!--
-**yugankrawat27-code/yugankrawat27-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Civil engineer in Dehradun, Uttarakhand. Over 4 years as a Junior Engineer at the Mussoorie Dehradun Development Authority (MDDA), March 2021 to July 2025.
 
-Here are some ideas to get you started:
+**Work:** site inspection, building plans and bye-laws, technical reports
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Software:** AutoCAD, Revit, STAAD.Pro, MS Project, MS Excel
+
+**Project (in progress):** [Planning and estimation of a G+2 residential building](https://yugankrawat27-code.github.io/yugank-rawat/)
+
+**LinkedIn:** https://www.linkedin.com/in/yugank-rawat-a01977459
+
+**Email:** yugankrawat27@gmail.com
