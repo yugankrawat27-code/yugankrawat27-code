@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Yugank Rawat</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Yugank Rawat, civil engineer in Dehradun. Four years as a Junior Engineer at MDDA. Watch his G+2 house project being built in 3D.">
+<meta property="og:title" content="Yugank Rawat, civil engineer"><meta property="og:description" content="Site inspection, building plans and bye-laws, technical reports. Dehradun."><meta property="og:type" content="website">
+<meta property="og:url" content="https://yugank-rawat-portfolio.github.io/"><meta property="og:image" content="https://yugank-rawat-portfolio.github.io/share.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23ffc61a'/%3E%3Cpath d='M3 14V7h5v7M8 14V3h5v11' fill='none' stroke='%2316171a' stroke-width='1.8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@900&amp;family=Overpass:wght@400;600;800&amp;display=swap"><link rel="stylesheet" href="style.css">
+<style>
+#top{background:var(--sky);position:relative;overflow:hidden}#top nav{padding-inline:max(4vw,16px,calc(50% - 680px))}
+.hills{position:absolute;left:0;right:0;bottom:0;width:100%;height:58%;max-width:none}
+.hero{position:relative;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);align-items:center;padding-left:max(4vw,16px,calc(50% - 680px))}
+h1{font-size:min(13.4vw,27svh,220px);line-height:.84;min-width:min-content}.intro{padding-bottom:36px;position:relative;z-index:1}
+.who{display:flex;gap:18px;align-items:center;margin-top:26px;max-width:520px}.who img{flex:none;width:112px;height:112px;object-fit:cover;object-position:52% 0;background:var(--y);border:3px solid var(--k)}.who p{margin:0;font-weight:800;font-size:clamp(17px,1.4vw,20px);line-height:1.4}
+#model{height:clamp(460px,calc(100svh - 170px),760px);cursor:grab;touch-action:pan-y;position:relative;background:url(house.webp) center/contain no-repeat}#model.on{background:none}#model:active{cursor:grabbing}
+@media(max-width:800px){.hero{display:block;padding:0}.intro{padding:4px 16px 0}h1{font-size:30vw}#model{height:104vw}}
+#model canvas{position:absolute;inset:0;width:100%;height:100%;display:block}#model span{position:absolute;transform:translate(-50%,-50%);background:var(--k);color:#fff;font-size:14px;font-weight:600;padding:3px 9px;pointer-events:none;z-index:1;white-space:nowrap}
+#house{padding-top:22px}.about{margin-top:clamp(36px,5vw,70px)}.about h2{margin:0}.note{margin:16px 0 0;color:#c3c7cc;font-size:15px}
+#ctl{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px 28px;align-items:center}#ctl[hidden]{display:none}
+#ctl .now{display:flex;justify-content:space-between;gap:12px;font-weight:800;font-size:18px}#day{width:100%;height:44px;margin:0;accent-color:var(--y)}
+#house .btn{background:var(--y);border-color:var(--y);color:var(--k)}#house .btn:hover{background:#fff}#play{min-width:216px}
+#levels{display:flex}#levels button{font:600 15px Overpass,Arial,sans-serif;min-height:44px;padding:8px 13px;background:none;color:#fff;border:2px solid #fff;margin-left:-2px;cursor:pointer}#levels button[aria-pressed=true]{background:#fff;color:var(--k)}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:26px}.nums .big{display:block;text-transform:none;font-size:clamp(44px,6.4vw,84px);color:var(--y)}
+@media(max-width:960px){#ctl{grid-template-columns:minmax(0,1fr)}#levels button{flex:1;padding:8px 4px}#play{width:100%}}@media(max-width:600px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}#levels button{font-size:14px}}
+.mail{font-size:clamp(29px,6.7vw,92px);text-transform:none;text-decoration-thickness:.06em;display:inline-block;margin:4px 0 22px}
+.doors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.doors a{display:flex;flex-direction:column;padding:clamp(24px,3.4vw,52px);text-decoration:none;color:var(--k)}.doors svg,.doors img{width:100%;height:clamp(150px,16vw,230px);object-fit:cover;object-position:20% 60%;margin-bottom:26px;transition:transform .25s}.doors a:hover>:first-child{transform:translateY(-8px)}.doors .big{font-size:clamp(40px,4.6vw,72px);margin-bottom:12px;text-decoration-thickness:4px}.doors a:hover .big{text-decoration:underline}.doors span{font-weight:600;max-width:32ch}
+@media(max-width:800px){.doors{grid-template-columns:minmax(0,1fr)}}
+#contact{background:var(--y)}
+</style></head><body>
+<header id="top"><svg class="hills" viewBox="0 0 1200 500" preserveAspectRatio="none" aria-hidden="true"><path d="M0 190C90 150 130 90 210 110S330 200 420 150 560 30 660 70 790 190 880 140 1080 60 1200 130V500H0Z" fill="#9fcbe2"/><path d="M0 270C120 200 210 210 320 250S520 180 640 210 860 290 960 230 1130 200 1200 230V500H0Z" fill="#82b3b5"/><path d="M0 350C180 290 330 330 480 340S800 290 930 320 1120 340 1200 310V500H0Z" fill="#6f9f7a"/></svg><nav aria-label="Main"><a href="index.html" aria-current=page>Home</a><a href="project.html">House project</a><a href="work.html">Experience</a><a href="plan-check.html">Plan check</a><a href="#contact">Contact</a></nav>
+<div class="hero"><div class="intro"><h1>Yugank Rawat</h1><div class="who"><img src="yugank.webp" width="1410" height="1180" alt="Yugank Rawat, in glasses and an olive shirt"><p>Civil engineer in Dehradun. Over four years as a Junior Engineer at the Mussoorie Dehradun Development Authority.</p></div>
+<div class="btns"><a class="btn" href="mailto:yugankrawat27@gmail.com">Email me</a><a class="btn alt" href="https://www.linkedin.com/in/yugank-rawat-a01977459">LinkedIn</a></div></div>
+<div id="model" tabindex="0" role="img" aria-label="3D model of the three-storey house. Use the left and right arrow keys to turn it."></div></div></header>
+<section id="house" class="dark"><div id="ctl" hidden><button class="btn" id="play" type="button">Watch it being built</button><div><div class="now"><span id="stage">Finished</span><span id="dn">Day 237</span></div><input id="day" type="range" min="0" max="237" value="237" aria-label="Construction day"></div>
+<div id="levels" role="group" aria-label="View"><button type="button" data-l="9" aria-pressed="true">Whole</button><button type="button" data-l="2" aria-pressed="false">Second</button><button type="button" data-l="1" aria-pressed="false">First</button><button type="button" data-l="0" aria-pressed="false">Ground</button></div></div>
+<div class="two about"><h2>My G+2 house project</h2><div><p>A three-storey house planned for a 12 × 20 m plot in Dehradun, shown in 3D from the drawings. Drag the house to turn it, or choose a floor to look inside.</p><p>Planned schedule: 237 days. Self project, still in progress. Not for construction.</p></div></div>
+<div class="nums"><div><b class="big">341 m²</b>built-up area</div><div><b class="big">47.4%</b>ground coverage</div><div><b class="big">1.42</b>floor area ratio</div><div><b class="big">Zone IV</b>earthquake design</div></div>
+<div class="btns"><a class="btn" href="project.html">See drawings and calculations</a></div><p class="note">Sizes and dates come from the project. Colours, trees, car and crane are only for the picture.</p></section>
+
+
+
+
+
+
+<div class="doors"><a href="work.html" style="background:var(--r);color:#fff"><svg viewBox="0 0 200 120" aria-hidden="true"><path d="M20 112V30H88V112M112 112V30H188V112" fill="none" stroke="#fff" stroke-width="5"/><path d="M32 46h16v14H32zM60 46h16v14H60zM32 78h16v14H32zM60 78h16v14H60zM126 46h16v14h-16zM126 78h16v14h-16zM158 78h16v14h-16z" fill="#fff"/><circle cx="166" cy="53" r="17" fill="none" stroke="#ffc61a" stroke-width="6"/></svg><b class="big">Find the mistakes</b><span>Be the inspector. Five things don't match the approved plan.</span></a>
+<a href="plan-check.html" style="background:#fff"><svg viewBox="0 0 200 120" aria-hidden="true"><path d="M100 28L186 74 100 118 14 74Z" fill="#86b45c"/><path d="M100 8L146 32V72L100 96 54 72V32Z" fill="#d5d9dd"/><path d="M100 8L146 32 100 56 54 32Z" fill="#f3f4f5"/><path d="M54 32L100 56V96L54 72Z" fill="#fff"/><path d="M100 8L146 32V72L100 96 54 72V32ZM54 32L100 56 146 32M100 56V96M54 52L100 76 146 52" fill="none" stroke="#16171a" stroke-width="3" stroke-linejoin="round"/></svg><b class="big">Will it fit the plot?</b><span>Resize a house and see when it breaks the limits.</span></a>
+<a href="project.html" style="background:var(--y)"><img src="sheet-2.png" alt="" width="1987" height="1405" loading="lazy"><b class="big">See the drawings</b><span>Floor plans, structure, earthquake forces and schedule.</span></a></div>
+<div class="tape"></div>
+<footer id="contact"><h2>Have a site for me?</h2><p>I am interested in site, project and building approval work. Email me for my full resume.</p><a class="big mail" href="mailto:yugankrawat27@gmail.com">yugankrawat27<wbr>@gmail.com</a><div class="btns" style="margin:0"><a class="btn" href="https://www.linkedin.com/in/yugank-rawat-a01977459">LinkedIn</a><a class="btn alt" href="https://github.com/yugankrawat27-code">GitHub</a><a class="btn alt" href="#top">Back to top</a></div></footer>
+<script src="model.js"></script></body></html>

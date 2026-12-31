@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Plan check | Yugank Rawat</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Resize a house on its plot and see if it stays within the coverage and floor area limits.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23ffc61a'/%3E%3Cpath d='M3 14V7h5v7M8 14V3h5v11' fill='none' stroke='%2316171a' stroke-width='1.8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@900&amp;family=Overpass:wght@400;600;800&amp;display=swap"><link rel="stylesheet" href="style.css">
+<style>
+label{display:grid;grid-template-columns:1fr auto;font-weight:800;margin:0 0 10px}label input{grid-column:1/-1;width:100%;height:44px;margin:0;accent-color:var(--k)}
+#iso{width:100%;max-height:520px}.res{display:flex;gap:34px;margin:6px 0 4px}.res .big{display:block;font-size:clamp(44px,5.6vw,72px)}.res .bad{color:var(--r)}#say{font-weight:800;font-size:20px;min-height:3.1em;margin-top:10px}
+.mail{font-size:clamp(29px,6.7vw,92px);text-transform:none;text-decoration-thickness:.06em;display:inline-block;margin:4px 0 22px}
+#try{padding-top:28px}#contact{background:#fff}
+</style></head><body>
+<header id="top"><nav aria-label="Main"><a href="index.html">Home</a><a href="project.html">House project</a><a href="work.html">Experience</a><a href="plan-check.html" aria-current=page>Plan check</a><a href="#contact">Contact</a></nav></header>
+<section id="try"><div class="two"><div><h2>Will it fit the plot?</h2><p>Ground coverage and floor area ratio (FAR) are two checks made on a building plan. Resize this house on its 12 × 20 m plot and see if it still passes.</p><div style="margin-top:26px"><label for="w">Width <output id="wo"></output><input id="w" type="range" min="5" max="12" step="0.05"></label><label for="d">Depth <output id="do"></output><input id="d" type="range" min="6" max="20" step="0.05"></label><label for="f">Floors <output id="fo"></output><input id="f" type="range" min="1" max="5" step="1"></label><button class="btn alt" id="reset" type="button">Back to the project's size</button></div></div>
+<div><svg id="iso" viewBox="-18.5 -12.6 30 29.4" role="img" aria-label="The house on its plot"></svg><div class="res"><div><b class="big" id="cv"></b>coverage, limit 65%</div><div><b class="big" id="rv"></b>FAR, limit 1.70</div></div><p id="say" role="status"></p><p style="font-size:15px">A simple illustration, not an approval. Setbacks, height and parking are checked separately. Limits are from the bye-laws document on MDDA's website, for this plot size in the plains.</p></div></div></section><div class="tape"></div>
+<footer id="contact"><h2>Have a site for me?</h2><p>I am interested in site, project and building approval work. Email me for my full resume.</p><a class="big mail" href="mailto:yugankrawat27@gmail.com">yugankrawat27<wbr>@gmail.com</a><div class="btns" style="margin:0"><a class="btn" href="https://www.linkedin.com/in/yugank-rawat-a01977459">LinkedIn</a><a class="btn alt" href="https://github.com/yugankrawat27-code">GitHub</a><a class="btn alt" href="#top">Back to top</a></div></footer>
+<script>{
+const $=i=>document.getElementById(i),start={w:8.85,d:12.85,f:3};
+const P=(...a)=>a.map(([x,y,z])=>((x-y)*.866).toFixed(2)+','+((x+y)*.5-z).toFixed(2)).join(' '),G=(p,f)=>`<polygon points="${P(...p)}" fill="${f}" stroke="#16171a" stroke-width=".09" stroke-linejoin="round"/>`;
+const draw=()=>{
+  const w=+$('w').value,d=+$('d').value,f=+$('f').value,c=w*d/240,r=c*f,co=c>.65+1e-9,ro=r>1.7+1e-9,bad=co||ro;
+  $('wo').textContent=w.toFixed(2)+' m';$('do').textContent=d.toFixed(2)+' m';$('fo').textContent=f;
+  $('cv').textContent=(c*100).toFixed(1)+'%';$('rv').textContent=r.toFixed(2);$('cv').classList.toggle('bad',co);$('rv').classList.toggle('bad',ro);
+  const a=(12-w)/2,b=(20-d)/2,A=a+w,D=b+d,h=2.4;let s=G([[0,0,0],[12,0,0],[12,20,0],[0,20,0]],'#86b45c');
+  for(let i=0;i<f;i++){const z=i*h,t=z+h;s+=G([[A,b,z],[A,D,z],[A,D,t],[A,b,t]],bad?'#b83213':'#d5d9dd')+G([[a,D,z],[A,D,z],[A,D,t],[a,D,t]],bad?'#e65a35':'#fff');
+    for(const q of [.18,.62]){const x=a+w*q,X=x+w*.2;s+=G([[x,D,z+.8],[X,D,z+.8],[X,D,z+1.8],[x,D,z+1.8]],'#5fb4e0')}
+    for(const q of [.12,.42,.72]){const y=b+d*q,Y=y+d*.14;s+=G([[A,y,z+.8],[A,Y,z+.8],[A,Y,z+1.8],[A,y,z+1.8]],'#4a9cc8')}}
+  s+=G([[a,b,f*h],[A,b,f*h],[A,D,f*h],[a,D,f*h]],bad?'#ff8f6e':'#f3f4f5');$('iso').innerHTML=s;
+  $('say').textContent=co&&ro?'Over both limits. Reduce the footprint first.':co?'Too much of the plot is covered. Reduce the width or depth.':ro?'Too much floor area for this plot. Remove a floor or make each one smaller.':'Within both limits.';
+};
+const reset=()=>{for(const k in start)$(k).value=start[k];draw()};
+for(const k in start)$(k).oninput=draw;$('reset').onclick=reset;reset();
+}</script></body></html>
